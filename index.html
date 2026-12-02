@@ -1,0 +1,614 @@
+<!DOCTYPE html>
+<html lang="ms">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Holistic Care Johor</title>
+<meta name="description" content="Holistic Care Johor (HCJ), Segamat. Daftar Kursus Asas Bekam 26 Disember 2026 dan tempah sesi penjagaan badan Bioelektrik Genqi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+/* Layout idea: daun hijau + emas dari poster HCJ. Dua motif: gelang bulat (kesan cawan bekam)
+   dan garis denyut (bioelektrik). Hero dua laluan: daftar kursus / tempah servis. Tema cerah sahaja. */
+:root{
+  color-scheme: light;
+  --paper:#f6faf1;
+  --card:#ffffff;
+  --ink:#10261a;
+  --muted:#4d6557;
+  --leaf-900:#0d3b22;
+  --leaf-700:#14673a;
+  --leaf-500:#23994f;
+  --leaf-100:#e2f3df;
+  --gold:#e0a80f;
+  --gold-soft:#fdf0bf;
+  --chili:#d62b1f;
+  --line:#d5e6d2;
+  --display:"Bricolage Grotesque","Trebuchet MS",system-ui,sans-serif;
+  --body:"Figtree",system-ui,-apple-system,"Segoe UI",sans-serif;
+  --r:18px;
+  --shadow:0 18px 40px -22px rgba(13,59,34,.45);
+}
+*{box-sizing:border-box}
+[hidden]{display:none !important}
+html{scroll-behavior:smooth;scroll-padding-top:76px}
+body{margin:0;background:var(--paper);color:var(--ink);font-family:var(--body);font-size:16px;line-height:1.6;-webkit-font-smoothing:antialiased}
+img,svg{max-width:100%}
+h1,h2,h3{font-family:var(--display);line-height:1.08;margin:0;text-wrap:balance;letter-spacing:-.015em}
+p{margin:0}
+a{color:inherit}
+.wrap{width:min(1120px,100% - 40px);margin-inline:auto}
+:focus-visible{outline:3px solid var(--gold);outline-offset:3px;border-radius:6px}
+
+/* Nav */
+.nav{position:sticky;top:0;z-index:30;background:rgba(246,250,241,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.nav .wrap{display:flex;align-items:center;justify-content:space-between;gap:16px;height:64px}
+.brand{display:flex;align-items:center;gap:10px;text-decoration:none}
+.mark{width:38px;height:38px;border-radius:50%;background:var(--leaf-900);display:grid;place-items:center;flex:none;box-shadow:inset 0 0 0 2px var(--gold)}
+.brand b{font-family:var(--display);font-size:17px;font-weight:800;line-height:1.05;display:block}
+.brand small{font-size:11.5px;color:var(--muted);display:block;line-height:1.2}
+.links{display:flex;gap:26px;font-weight:600;font-size:15px}
+.links a{text-decoration:none;color:var(--leaf-900)}
+.links a:hover{color:var(--leaf-500)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;font-family:var(--body);font-weight:700;font-size:16px;text-decoration:none;border:0;cursor:pointer;border-radius:999px;padding:14px 24px;transition:transform .15s ease,box-shadow .15s ease,background .15s ease}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{background:linear-gradient(180deg,#f6c530,var(--gold));color:#2a1d00;box-shadow:0 10px 22px -10px rgba(224,168,15,.9)}
+.btn-leaf{background:var(--leaf-700);color:#fff;box-shadow:0 10px 22px -12px rgba(20,103,58,.9)}
+.btn-leaf:hover{background:var(--leaf-900)}
+.btn-ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px rgba(255,255,255,.55)}
+.btn-ghost:hover{background:rgba(255,255,255,.12)}
+.btn-sm{padding:10px 18px;font-size:14.5px}
+
+/* Hero */
+.hero{position:relative;overflow:hidden;background:
+  radial-gradient(900px 480px at 85% -10%,rgba(246,197,48,.28),transparent 60%),
+  radial-gradient(700px 520px at -10% 110%,rgba(35,153,79,.55),transparent 60%),
+  linear-gradient(160deg,#0a3520 0%,#125c33 55%,#1b7d43 100%);
+  color:#fff}
+.rings{position:absolute;inset:0;pointer-events:none;opacity:.9}
+.hero .wrap{position:relative;display:grid;grid-template-columns:1.05fr .95fr;gap:48px;align-items:center;padding:64px 0 76px}
+.eyebrow{display:inline-flex;align-items:center;gap:8px;font-size:13.5px;font-weight:700;letter-spacing:.04em;text-transform:uppercase;background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.25);padding:7px 14px;border-radius:999px}
+.dot{width:8px;height:8px;border-radius:50%;background:#f6c530;box-shadow:0 0 0 0 rgba(246,197,48,.7);animation:ping 2s infinite}
+@keyframes ping{70%{box-shadow:0 0 0 10px rgba(246,197,48,0)}100%{box-shadow:0 0 0 0 rgba(246,197,48,0)}}
+.hero h1{font-size:clamp(40px,6.4vw,74px);font-weight:800;margin:20px 0 18px}
+.hero h1 em{font-style:normal;color:#f6c530;position:relative;white-space:nowrap}
+.hero h1 em::after{content:"";position:absolute;left:0;right:0;bottom:-.06em;height:.12em;border-radius:99px;background:linear-gradient(90deg,#f6c530,rgba(246,197,48,0))}
+.lead{font-size:18px;color:#d9eedd;max-width:52ch}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.trust{display:flex;flex-wrap:wrap;gap:8px 22px;margin-top:28px;font-size:14.5px;color:#cfe8d5}
+.trust span{display:inline-flex;align-items:center;gap:7px}
+.trust svg{flex:none}
+
+/* Ticket */
+.stage{position:relative}
+.cups{position:absolute;right:-6px;top:-64px;width:210px;animation:float 6s ease-in-out infinite}
+@keyframes float{50%{transform:translateY(-10px)}}
+.ticket{position:relative;background:var(--card);color:var(--ink);border-radius:26px;box-shadow:0 40px 70px -30px rgba(0,0,0,.6);overflow:hidden;animation:rise .7s cubic-bezier(.2,.7,.2,1) both}
+@keyframes rise{from{transform:translateY(22px)}to{transform:none}}
+.ticket-top{padding:26px 26px 20px;background:linear-gradient(180deg,#fff,#f4faf0)}
+.tag{display:inline-block;font-size:12px;font-weight:700;letter-spacing:.06em;text-transform:uppercase;color:var(--leaf-700);background:var(--leaf-100);padding:5px 11px;border-radius:999px}
+.ticket h2{font-size:30px;font-weight:800;margin:12px 0 4px}
+.ticket .with{font-size:14px;color:var(--muted)}
+.meta{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:18px}
+.meta div{background:#fff;border:1px solid var(--line);border-radius:14px;padding:11px 13px}
+.meta dt{font-size:12px;color:var(--muted);font-weight:600}
+.meta dd{margin:0;font-weight:700;font-size:15.5px;line-height:1.3}
+.tear{position:relative;height:0;border-top:2px dashed var(--line)}
+.tear::before,.tear::after{content:"";position:absolute;top:-13px;width:26px;height:26px;border-radius:50%;background:#125c33}
+.tear::before{left:-13px}.tear::after{right:-13px}
+.ticket-bot{padding:20px 26px 26px;display:grid;gap:16px}
+.price-row{display:flex;align-items:flex-end;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.price small{display:block;font-size:12.5px;color:var(--muted);font-weight:600}
+.price strong{font-family:var(--display);font-size:46px;font-weight:800;color:var(--chili);line-height:1;font-variant-numeric:tabular-nums}
+.count{display:flex;gap:6px}
+.count div{min-width:52px;text-align:center;background:var(--leaf-900);color:#fff;border-radius:12px;padding:7px 6px}
+.count b{display:block;font-family:var(--display);font-size:21px;font-variant-numeric:tabular-nums;line-height:1.1}
+.count span{font-size:10.5px;letter-spacing:.05em;text-transform:uppercase;color:#bfe3c8}
+.ticket .btn{width:100%}
+
+/* Sections */
+section{padding:76px 0}
+.kicker{font-size:13px;font-weight:700;letter-spacing:.09em;text-transform:uppercase;color:var(--leaf-500)}
+.head{max-width:680px;margin-bottom:36px}
+.head h2{font-size:clamp(30px,4.4vw,46px);font-weight:800;margin:8px 0 12px;color:var(--leaf-900)}
+.head p{color:var(--muted);font-size:17.5px}
+
+/* Kursus */
+.course{display:grid;grid-template-columns:1.1fr .9fr;gap:22px}
+.panel{background:var(--card);border:1px solid var(--line);border-radius:var(--r);padding:28px;box-shadow:var(--shadow)}
+.panel h3{font-size:22px;font-weight:700;color:var(--leaf-900);margin-bottom:16px}
+.checks{list-style:none;margin:0;padding:0;display:grid;gap:12px}
+.checks li{display:flex;gap:12px;align-items:flex-start;font-weight:500}
+.tick{flex:none;width:24px;height:24px;border-radius:50%;background:var(--leaf-500);display:grid;place-items:center;margin-top:1px}
+.certs{display:grid;gap:14px}
+.cert{position:relative;display:flex;gap:14px;align-items:center;border-radius:16px;padding:16px 18px;background:linear-gradient(120deg,var(--gold-soft),#fff8dc);border:1px solid #f0d77a}
+.cert b{display:block;font-size:16.5px;line-height:1.3}
+.cert span{font-size:14px;color:#6b5a1e}
+.num{flex:none;width:42px;height:42px;border-radius:50%;background:var(--leaf-900);color:#f6c530;font-family:var(--display);font-weight:800;font-size:20px;display:grid;place-items:center}
+.bonus{margin-top:22px;display:flex;gap:16px;align-items:center;background:var(--leaf-900);color:#fff;border-radius:var(--r);padding:22px 26px;position:relative;overflow:hidden}
+.bonus::after{content:"";position:absolute;right:-60px;top:-60px;width:220px;height:220px;border-radius:50%;border:26px solid rgba(246,197,48,.16)}
+.bonus .pill{flex:none;background:#f6c530;color:#2a1d00;font-weight:800;font-size:13px;letter-spacing:.06em;text-transform:uppercase;padding:7px 13px;border-radius:999px}
+.bonus p{position:relative;font-size:16.5px}
+
+/* Borang */
+.reg{background:
+  radial-gradient(600px 300px at 100% 0,rgba(246,197,48,.2),transparent 65%),
+  var(--leaf-100)}
+.reg-grid{display:grid;grid-template-columns:.85fr 1.15fr;gap:36px;align-items:start}
+.steps{list-style:none;margin:24px 0 0;padding:0;display:grid;gap:16px;counter-reset:s}
+.steps li{counter-increment:s;display:flex;gap:14px;align-items:flex-start}
+.steps li::before{content:counter(s);flex:none;width:34px;height:34px;border-radius:50%;background:#fff;border:2px solid var(--leaf-500);color:var(--leaf-700);font-family:var(--display);font-weight:800;display:grid;place-items:center}
+.steps b{display:block;line-height:1.3}
+.steps span{font-size:15px;color:var(--muted)}
+form{display:grid;gap:16px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:16px}
+.row > *{min-width:0}
+label{display:grid;gap:6px;font-weight:600;font-size:14.5px}
+label small{font-weight:500;color:var(--muted)}
+input,select{font:inherit;font-size:16px;width:100%;padding:13px 14px;border-radius:12px;border:1.5px solid #bcd6b9;background:#fff;color:var(--ink)}
+input:focus,select:focus{outline:none;border-color:var(--leaf-500);box-shadow:0 0 0 4px rgba(35,153,79,.18)}
+.err{color:var(--chili);font-size:13.5px;font-weight:600;min-height:0}
+.invalid{border-color:var(--chili)}
+.note{font-size:13.5px;color:var(--muted)}
+.done{border:2px solid var(--leaf-500);background:#fff;border-radius:var(--r);padding:22px;display:grid;gap:14px}
+.done h3{font-size:21px;color:var(--leaf-900)}
+.sum{margin:0;display:grid;grid-template-columns:auto 1fr;gap:6px 16px;font-size:15px}
+.sum dt{color:var(--muted)}
+.sum dd{margin:0;font-weight:600;overflow-wrap:anywhere}
+.btn-wa{background:#1fa855;color:#fff;box-shadow:0 10px 22px -12px rgba(31,168,85,.9)}
+.btn-wa:hover{background:#17924a}
+.link-btn{background:none;border:0;padding:0;font:inherit;font-weight:600;color:var(--leaf-700);text-decoration:underline;cursor:pointer;justify-self:start}
+
+/* Servis */
+.svc-top{display:grid;grid-template-columns:1.1fr .9fr;gap:28px;align-items:center;margin-bottom:30px}
+.pulse-card{position:relative;background:linear-gradient(140deg,#0d3b22,#18703f);color:#fff;border-radius:24px;padding:28px;overflow:hidden;box-shadow:var(--shadow)}
+.pulse-card svg{display:block;width:100%;height:auto;margin:6px 0 14px}
+.pulse-line{stroke-dasharray:900;stroke-dashoffset:900;animation:draw 3.6s ease-in-out infinite}
+@keyframes draw{55%{stroke-dashoffset:0}100%{stroke-dashoffset:-900}}
+.from{display:flex;align-items:baseline;gap:10px;flex-wrap:wrap}
+.from small{font-size:13.5px;color:#c9e7d0;font-weight:600}
+.from strong{font-family:var(--display);font-size:44px;font-weight:800;color:#f6c530;line-height:1}
+.benefits{list-style:none;padding:0;margin:20px 0 0;display:grid;grid-template-columns:1fr 1fr;gap:10px}
+.benefits li{display:flex;gap:10px;align-items:center;background:#fff;border:1px solid var(--line);border-radius:14px;padding:12px 14px;font-weight:600;font-size:15px}
+.pk{display:grid;grid-template-columns:repeat(4,1fr);gap:14px}
+.pk button{all:unset;box-sizing:border-box;cursor:pointer;display:flex;flex-direction:column;gap:6px;background:var(--card);border:1.5px solid var(--line);border-radius:var(--r);padding:18px;transition:transform .15s ease,border-color .15s ease,box-shadow .15s ease;position:relative}
+.pk button:hover{transform:translateY(-3px);border-color:var(--leaf-500);box-shadow:var(--shadow)}
+.pk button:focus-visible{outline:3px solid var(--gold);outline-offset:3px}
+.pk button[aria-pressed="true"]{border-color:var(--leaf-700);background:var(--leaf-100);box-shadow:var(--shadow)}
+.pk i{font-style:normal;font-family:var(--display);font-weight:800;font-size:14px;width:30px;height:30px;border-radius:50%;background:var(--leaf-700);color:#fff;display:grid;place-items:center}
+.pk b{font-family:var(--display);font-size:18.5px;line-height:1.15;color:var(--leaf-900)}
+.pk span{font-size:14px;color:var(--muted);line-height:1.4}
+.pk u{text-decoration:none;margin-top:auto;padding-top:8px;font-size:13.5px;font-weight:700;color:var(--leaf-700)}
+.book{margin-top:26px}
+
+/* Lokasi */
+.loc{background:var(--leaf-900);color:#fff;position:relative;overflow:hidden}
+.loc .head h2{color:#fff}.loc .head p{color:#cfe8d5}.loc .kicker{color:#f6c530}
+.loc-grid{display:grid;grid-template-columns:1fr 1fr;gap:22px}
+.loc-card{background:rgba(255,255,255,.07);border:1px solid rgba(255,255,255,.16);border-radius:var(--r);padding:26px;display:grid;gap:14px;align-content:start}
+.loc-card h3{font-size:20px;color:#f6c530}
+.loc-card address{font-style:normal;font-size:17px;line-height:1.6}
+.tel{display:grid;gap:10px}
+.tel a{display:flex;align-items:center;gap:12px;text-decoration:none;font-family:var(--display);font-weight:700;font-size:24px;font-variant-numeric:tabular-nums}
+.tel a:hover{color:#f6c530}
+.wa-ic{flex:none;width:38px;height:38px;border-radius:50%;background:#1fa855;display:grid;place-items:center}
+.pending{font-size:13.5px;color:#bfe3c8}
+
+footer{background:#082a18;color:#bfe3c8;padding:34px 0 110px;font-size:14px}
+footer .wrap{display:grid;gap:10px}
+footer .motto{font-family:var(--display);font-size:20px;font-weight:700;color:#fff;line-height:1.3}
+.mock{display:inline-block;justify-self:start;border:1px dashed rgba(255,255,255,.35);border-radius:10px;padding:8px 12px;color:#e5f4e8}
+
+/* Mobile bar */
+.bar{position:fixed;left:12px;right:12px;bottom:12px;z-index:40;display:none;gap:10px;background:#fff;border:1px solid var(--line);border-radius:999px;padding:7px;box-shadow:0 18px 40px -14px rgba(0,0,0,.4)}
+.bar .btn{flex:1;padding:12px 10px;font-size:15px}
+
+@media (max-width:900px){
+  .hero .wrap{grid-template-columns:1fr;gap:70px;padding:44px 0 56px}
+  .course,.reg-grid,.svc-top,.loc-grid{grid-template-columns:1fr}
+  .pk{grid-template-columns:repeat(2,1fr)}
+  .links{display:none}
+  .bar{display:flex}
+  section{padding:56px 0}
+  .cups{width:150px;top:-58px;right:4px}
+}
+@media (max-width:480px){
+  .row,.benefits,.meta{grid-template-columns:1fr}
+  .nav .btn{display:none}
+  .panel{padding:22px}
+  .bonus{flex-direction:column;align-items:flex-start}
+  .tel a{font-size:21px}
+  .price strong{font-size:40px}
+}
+@media (prefers-reduced-motion:reduce){
+  *{animation:none !important;transition:none !important}
+  html{scroll-behavior:auto}
+  .pulse-line{stroke-dashoffset:0}
+}
+</style>
+</head>
+<body>
+
+<header class="nav">
+  <div class="wrap">
+    <a class="brand" href="#top" aria-label="Holistic Care Johor, ke atas">
+      <span class="mark" aria-hidden="true">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none"><path d="M12 21c0-6 1-9 6-13-1 7-2 10-6 13Z" fill="#7ed08f"/><path d="M12 21c0-5-1-8-6-11 0 6 2 9 6 11Z" fill="#f6c530"/><circle cx="12" cy="5" r="2.2" fill="#fff"/></svg>
+      </span>
+      <span><b>Holistic Care Johor</b><small>Kesihatan Anda, Keutamaan Kami</small></span>
+    </a>
+    <nav class="links" aria-label="Utama">
+      <a href="#kursus">Kursus</a>
+      <a href="#servis">Servis Genqi</a>
+      <a href="#lokasi">Lokasi</a>
+    </nav>
+    <a class="btn btn-gold btn-sm" href="#daftar">Daftar Kursus</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- HERO -->
+<div class="hero">
+  <svg class="rings" viewBox="0 0 1200 700" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-opacity=".09" stroke-width="2">
+      <circle cx="1010" cy="120" r="70"/><circle cx="1010" cy="120" r="130"/><circle cx="1010" cy="120" r="200"/><circle cx="1010" cy="120" r="280"/>
+      <circle cx="120" cy="640" r="60"/><circle cx="120" cy="640" r="120"/><circle cx="120" cy="640" r="190"/>
+    </g>
+    <g fill="#f6c530" fill-opacity=".12"><circle cx="560" cy="80" r="26"/><circle cx="640" cy="620" r="40"/><circle cx="330" cy="150" r="14"/></g>
+  </svg>
+  <div class="wrap">
+    <div>
+      <span class="eyebrow"><span class="dot"></span>Pendaftaran kini dibuka · Segamat, Johor</span>
+      <h1>Belajar bekam dengan <em>ilmu yang betul</em>.</h1>
+      <p class="lead">Holistic Care Johor (HCJ) menganjurkan Kursus Asas Bekam secara teori dan praktikal dengan kerjasama Kolej Komuniti Batu Pahat. Di pusat yang sama, anda boleh menempah sesi penjagaan badan Bioelektrik Genqi.</p>
+      <div class="cta">
+        <a class="btn btn-gold" href="#daftar">Daftar Kursus Asas Bekam</a>
+        <a class="btn btn-ghost" href="#servis">Lihat Servis Genqi</a>
+      </div>
+      <div class="trust">
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#f6c530" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>2 sijil setiap peserta</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#f6c530" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Set bekam disediakan</span>
+        <span><svg width="18" height="18" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#f6c530" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></svg>Tenaga pengajar bertauliah</span>
+      </div>
+    </div>
+
+    <div class="stage">
+      <svg class="cups" viewBox="0 0 220 110" aria-hidden="true">
+        <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#fff" stop-opacity=".85"/><stop offset="1" stop-color="#bfe9cb" stop-opacity=".35"/></linearGradient></defs>
+        <g stroke="#fff" stroke-opacity=".9" stroke-width="2.5">
+          <g><rect x="29" y="22" width="14" height="14" rx="3" fill="#2f7fd6" stroke="none"/><path d="M8 100V70c0-22 12-36 28-36s28 14 28 36v30Z" fill="url(#g)"/><path d="M18 90V72c0-12 5-21 12-25" fill="none" stroke-opacity=".7" stroke-linecap="round"/></g>
+          <g transform="translate(74 -18)"><rect x="29" y="22" width="14" height="14" rx="3" fill="#2f7fd6" stroke="none"/><path d="M4 118V74c0-25 14-40 32-40s32 15 32 40v44Z" fill="url(#g)"/><path d="M15 106V76c0-14 6-24 14-28" fill="none" stroke-opacity=".7" stroke-linecap="round"/></g>
+          <g transform="translate(150 0)"><rect x="29" y="22" width="14" height="14" rx="3" fill="#2f7fd6" stroke="none"/><path d="M8 100V70c0-22 12-36 28-36s28 14 28 36v30Z" fill="url(#g)"/><path d="M18 90V72c0-12 5-21 12-25" fill="none" stroke-opacity=".7" stroke-linecap="round"/></g>
+        </g>
+      </svg>
+
+      <article class="ticket" aria-labelledby="tk">
+        <div class="ticket-top">
+          <span class="tag">Kursus akan datang</span>
+          <h2 id="tk">Kursus Asas Bekam</h2>
+          <p class="with">HCJ dengan kerjasama Kolej Komuniti Batu Pahat</p>
+          <dl class="meta">
+            <div><dt>Tarikh</dt><dd>26 Disember 2026 (Sabtu)</dd></div>
+            <div><dt>Masa</dt><dd>8.00 pagi – 5.00 petang</dd></div>
+          </dl>
+        </div>
+        <div class="tear" aria-hidden="true"></div>
+        <div class="ticket-bot">
+          <div class="price-row">
+            <div class="price"><small>Yuran penyertaan</small><strong>RM299</strong></div>
+            <div class="count" id="count" aria-label="Masa berbaki sebelum kursus">
+              <div><b id="cd">–</b><span>hari</span></div>
+              <div><b id="ch">–</b><span>jam</span></div>
+              <div><b id="cm">–</b><span>minit</span></div>
+            </div>
+          </div>
+          <a class="btn btn-leaf" href="#daftar">Tempah tempat saya</a>
+          <p class="note">Tempat terhad. Lokasi kursus di HCJ, Bandar Segamat Baru.</p>
+        </div>
+      </article>
+    </div>
+  </div>
+</div>
+
+<!-- KURSUS -->
+<section id="kursus">
+  <div class="wrap">
+    <div class="head">
+      <span class="kicker">Kursus Asas Bekam</span>
+      <h2>Sehari penuh teori dan praktikal</h2>
+      <p>Sesuai untuk yang baru mula dan mahu belajar kemahiran bekam mengikut tertib yang betul, dibimbing terus oleh tenaga pengajar bertauliah.</p>
+    </div>
+    <div class="course">
+      <div class="panel">
+        <h3>Apa yang anda akan dapat</h3>
+        <ul class="checks">
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Set bekam untuk setiap peserta.</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Pembelajaran teori dan praktikal.</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Bimbingan tenaga pengajar bertauliah.</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Group Support HCJ selepas kursus.</li>
+        </ul>
+      </div>
+      <div class="panel">
+        <h3>2 sijil untuk setiap peserta</h3>
+        <div class="certs">
+          <div class="cert"><span class="num">1</span><div><b>Sijil Penyertaan Rasmi</b><span>Kolej Komuniti Batu Pahat</span></div></div>
+          <div class="cert"><span class="num">2</span><div><b>Sijil Penyertaan</b><span>Holistic Care Johor (HCJ)</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="bonus">
+      <span class="pill">Bonus istimewa</span>
+      <p>Pengenalan Urutan Bioelektrik sebagai ilmu tambahan kepada semua peserta.</p>
+    </div>
+  </div>
+</section>
+
+<!-- DAFTAR -->
+<section id="daftar" class="reg">
+  <div class="wrap reg-grid">
+    <div>
+      <span class="kicker">Pendaftaran peserta</span>
+      <div class="head" style="margin-bottom:0">
+        <h2>Daftar dalam masa seminit</h2>
+        <p>Isi borang ini, kemudian hantar terus ke WhatsApp HCJ untuk pengesahan tempat.</p>
+      </div>
+      <ol class="steps">
+        <li><div><b>Isi borang pendaftaran</b><span>Nama, nombor telefon dan bilangan peserta.</span></div></li>
+        <li><div><b>Hantar ke WhatsApp HCJ</b><span>Butiran anda disusun siap dalam satu mesej.</span></div></li>
+        <li><div><b>Terima pengesahan dan cara bayaran</b><span>Pihak HCJ akan membalas dengan butiran yuran RM299.</span></div></li>
+      </ol>
+    </div>
+
+    <div class="panel">
+      <form id="regForm" novalidate>
+        <label for="r-nama">Nama penuh <small>Seperti dalam kad pengenalan, untuk dicetak pada sijil</small>
+          <input id="r-nama" name="nama" autocomplete="name" required>
+          <span class="err" id="r-nama-err" role="alert"></span>
+        </label>
+        <div class="row">
+          <label for="r-tel">Nombor telefon
+            <input id="r-tel" name="tel" type="tel" inputmode="tel" autocomplete="tel" placeholder="cth. 012-345 6789" required>
+            <span class="err" id="r-tel-err" role="alert"></span>
+          </label>
+          <label for="r-kawasan">Kawasan / bandar
+            <input id="r-kawasan" name="kawasan" placeholder="cth. Segamat">
+          </label>
+        </div>
+        <div class="row">
+          <label for="r-bil">Bilangan peserta
+            <select id="r-bil" name="bil">
+              <option value="1">1 orang</option><option value="2">2 orang</option><option value="3">3 orang</option><option value="4">4 orang</option><option value="5">5 orang</option>
+            </select>
+          </label>
+          <label for="r-level">Pengalaman bekam
+            <select id="r-level" name="level">
+              <option>Baru mula</option><option>Ada asas</option><option>Sudah berpengalaman</option>
+            </select>
+          </label>
+        </div>
+        <button class="btn btn-leaf" type="submit">Semak dan teruskan</button>
+        <p class="note">Maklumat anda hanya digunakan untuk urusan pendaftaran kursus ini.</p>
+      </form>
+
+      <div class="done" id="regDone" hidden>
+        <h3>Semak butiran anda</h3>
+        <dl class="sum" id="regSum"></dl>
+        <a class="btn btn-wa" id="regWa" href="https://wa.me/60132300030" target="_blank" rel="noopener">Hantar pendaftaran di WhatsApp</a>
+        <p class="note">Pendaftaran hanya lengkap selepas mesej dihantar dan disahkan oleh HCJ. WhatsApp: 013-230 0030.</p>
+        <button class="link-btn" type="button" id="regEdit">Ubah butiran</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- SERVIS -->
+<section id="servis">
+  <div class="wrap">
+    <div class="svc-top">
+      <div>
+        <span class="kicker">Servis di HCJ</span>
+        <div class="head" style="margin-bottom:0">
+          <h2>Penjagaan badan dengan teknik Bioelektrik Genqi</h2>
+          <p>Fokus pada keselesaan otot, sendi dan pergerakan badan. Pilih pakej mengikut bahagian badan yang anda mahu jaga.</p>
+        </div>
+        <ul class="benefits">
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Melancarkan peredaran darah</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Meningkatkan keselesaan badan</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Menyokong pergerakan harian</li>
+          <li><span class="tick"><svg width="14" height="14" viewBox="0 0 24 24" fill="none"><path d="m5 12 5 5 9-10" stroke="#fff" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/></svg></span>Meredakan ketegangan</li>
+        </ul>
+      </div>
+      <div class="pulse-card">
+        <span class="tag" style="background:rgba(255,255,255,.14);color:#fff">8 pakej Genqi</span>
+        <svg viewBox="0 0 400 110" aria-hidden="true">
+          <path d="M0 60h70l14-34 20 68 18-52 12 18h54l14-40 22 76 16-48 12 12h148" fill="none" stroke="#ffffff" stroke-opacity=".18" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/>
+          <path class="pulse-line" d="M0 60h70l14-34 20 68 18-52 12 18h54l14-40 22 76 16-48 12 12h148" fill="none" stroke="#f6c530" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+        <div class="from"><small>Harga bermula</small><strong>RM99</strong></div>
+        <p style="color:#d9eedd;margin-top:8px;font-size:15px">Badan sihat, kerja lancar, hidup lebih berkualiti.</p>
+      </div>
+    </div>
+
+    <div class="pk" id="pk" role="group" aria-label="Pilih pakej Genqi">
+      <button type="button" data-pk="Upper Back" aria-pressed="false"><i>1</i><b>Upper Back</b><span>Bahu dan belakang atas</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Lower Back" aria-pressed="false"><i>2</i><b>Lower Back</b><span>Pinggang dan belakang bawah</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Slipped Disc" aria-pressed="false"><i>3</i><b>Slipped Disc</b><span>Keselesaan bahagian belakang</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Scoliosis" aria-pressed="false"><i>4</i><b>Scoliosis</b><span>Keselesaan postur badan</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Frozen Shoulder" aria-pressed="false"><i>5</i><b>Frozen Shoulder</b><span>Bahu kaku dan pergerakan terhad</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Migraine / Vertigo" aria-pressed="false"><i>6</i><b>Migraine / Vertigo</b><span>Ketegangan kepala dan rasa berpusing</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Slimming" aria-pressed="false"><i>7</i><b>Slimming</b><span>Sokongan penjagaan bentuk badan</span><u>Pilih pakej</u></button>
+      <button type="button" data-pk="Kesejahteraan Lelaki" aria-pressed="false"><i>8</i><b>Kesejahteraan Lelaki</b><span>Sokongan kesihatan secara menyeluruh</span><u>Pilih pakej</u></button>
+    </div>
+
+    <div class="panel book" id="tempah">
+      <h3>Tempah sesi Genqi</h3>
+      <form id="bookForm" novalidate>
+        <div class="row">
+          <label for="b-nama">Nama
+            <input id="b-nama" name="nama" autocomplete="name" required>
+            <span class="err" id="b-nama-err" role="alert"></span>
+          </label>
+          <label for="b-pk">Pakej
+            <select id="b-pk" name="pakej">
+              <option value="">Belum pasti, minta cadangan</option>
+              <option>Upper Back</option><option>Lower Back</option><option>Slipped Disc</option><option>Scoliosis</option><option>Frozen Shoulder</option><option>Migraine / Vertigo</option><option>Slimming</option><option>Kesejahteraan Lelaki</option>
+            </select>
+          </label>
+        </div>
+        <div class="row">
+          <label for="b-tarikh">Tarikh pilihan
+            <input id="b-tarikh" name="tarikh" type="date">
+          </label>
+          <label for="b-masa">Waktu pilihan
+            <select id="b-masa" name="masa"><option>Pagi</option><option>Tengah hari</option><option>Petang</option></select>
+          </label>
+        </div>
+        <a class="btn btn-wa" id="bookWa" href="https://wa.me/60132300030" target="_blank" rel="noopener">Tempah melalui WhatsApp</a>
+        <p class="note">Harga setiap pakej dan slot kosong akan disahkan oleh HCJ di WhatsApp. Sesi ini untuk penjagaan dan keselesaan badan, bukan pengganti rawatan perubatan.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- LOKASI -->
+<section id="lokasi" class="loc">
+  <svg class="rings" viewBox="0 0 1200 500" preserveAspectRatio="xMidYMid slice" aria-hidden="true">
+    <g fill="none" stroke="#fff" stroke-opacity=".06" stroke-width="2"><circle cx="1080" cy="420" r="80"/><circle cx="1080" cy="420" r="160"/><circle cx="1080" cy="420" r="250"/></g>
+  </svg>
+  <div class="wrap" style="position:relative">
+    <div class="head">
+      <span class="kicker">Lokasi dan hubungi</span>
+      <h2>Jumpa kami di Bandar Segamat Baru</h2>
+      <p>Kursus dan semua sesi Genqi dijalankan di pusat HCJ.</p>
+    </div>
+    <div class="loc-grid">
+      <div class="loc-card">
+        <h3>Holistic Care Johor (HCJ)</h3>
+        <address>No. 69, Jalan Nagasari,<br>Bandar Segamat Baru,<br>85000 Segamat, Johor.</address>
+        <a class="btn btn-gold" style="justify-self:start" href="https://www.google.com/maps/search/?api=1&query=Holistic+Care+Johor+No+69+Jalan+Nagasari+Bandar+Segamat+Baru+85000+Segamat" target="_blank" rel="noopener">Buka di Google Maps</a>
+        <p class="pending">Waktu operasi: perlu sahkan dengan owner.</p>
+      </div>
+      <div class="loc-card">
+        <h3>Pertanyaan dan pendaftaran</h3>
+        <div class="tel">
+          <a href="https://wa.me/60132300030" target="_blank" rel="noopener"><span class="wa-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Zm4.9 12.4c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-2.800-1-4.700-3.500-4.900-3.700-.100-.200-1-1.300-1-2.500s.6-1.700.8-2c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.900c.1.200.1.400 0 .500l-.6.800c-.100.100-.200.300-.100.500.600 1 1.500 1.900 2.700 2.400.200.100.400.100.500-.100l.700-.900c.200-.200.300-.200.600-.100l1.800.9c.2.1.4.2.4.3.1.1.1.5-.1.900Z"/></svg></span>013-230 0030</a>
+          <a href="https://wa.me/60197969956" target="_blank" rel="noopener"><span class="wa-ic"><svg width="20" height="20" viewBox="0 0 24 24" fill="#fff"><path d="M12 3a9 9 0 0 0-7.7 13.6L3 21l4.5-1.2A9 9 0 1 0 12 3Zm4.9 12.4c-.2.6-1.2 1.1-1.7 1.2-.4.1-1 .1-1.6-.1-2.800-1-4.700-3.500-4.900-3.700-.100-.200-1-1.300-1-2.500s.6-1.700.8-2c.2-.2.5-.3.6-.3h.5c.2 0 .4 0 .6.5l.8 1.900c.1.200.1.400 0 .500l-.6.800c-.100.100-.200.300-.100.500.600 1 1.500 1.900 2.700 2.400.200.100.400.100.500-.100l.700-.900c.200-.200.300-.200.600-.100l1.800.9c.2.1.4.2.4.3.1.1.1.5-.1.900Z"/></svg></span>019-796 9956</a>
+        </div>
+        <p class="pending">Tekan nombor untuk terus ke WhatsApp.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer>
+  <div class="wrap">
+    <p class="motto">Belajar Dengan Ilmu, Beramal Dengan Kemahiran, Berkhidmat Dengan Amanah.</p>
+    <p>Holistic Care Johor (HCJ) · No. 69, Jalan Nagasari, Bandar Segamat Baru, 85000 Segamat, Johor.</p>
+    <span class="mock">Mockup v1 untuk semakan owner. Belum live.</span>
+  </div>
+</footer>
+
+<div class="bar" role="navigation" aria-label="Tindakan pantas">
+  <a class="btn btn-gold" href="#daftar">Daftar Kursus</a>
+  <a class="btn btn-wa" href="https://wa.me/60132300030" target="_blank" rel="noopener">WhatsApp</a>
+</div>
+
+<script>
+(function(){
+  var WA = "60132300030";
+  var FEE = 299;
+  function $(id){ return document.getElementById(id); }
+  function wa(text){ return "https://wa.me/" + WA + "?text=" + encodeURIComponent(text); }
+
+  /* Kiraan detik ke 26/12/2026, 8.00 pagi waktu Malaysia */
+  var target = new Date("2026-12-26T08:00:00+08:00").getTime();
+  function tick(){
+    var d = target - Date.now();
+    if (d <= 0){ $("count").innerHTML = "<div style='padding:9px 14px'><b style='font-size:15px'>Kursus bermula</b></div>"; return; }
+    var m = Math.floor(d / 60000);
+    $("cd").textContent = Math.floor(m / 1440);
+    $("ch").textContent = Math.floor((m % 1440) / 60);
+    $("cm").textContent = m % 60;
+  }
+  tick(); setInterval(tick, 30000);
+
+  /* Borang pendaftaran kursus */
+  var regForm = $("regForm"), regDone = $("regDone");
+  function setErr(id, msg){
+    $(id + "-err").textContent = msg;
+    $(id).classList.toggle("invalid", !!msg);
+    return !msg;
+  }
+  regForm.addEventListener("submit", function(e){
+    e.preventDefault();
+    var nama = $("r-nama").value.trim();
+    var tel = $("r-tel").value.trim();
+    var digits = tel.replace(/\D/g, "");
+    var ok1 = setErr("r-nama", nama.length < 3 ? "Sila isi nama penuh anda." : "");
+    var ok2 = setErr("r-tel", (digits.length < 9 || digits.length > 12) ? "Sila isi nombor telefon yang sah, cth. 012-345 6789." : "");
+    if (!ok1){ $("r-nama").focus(); return; }
+    if (!ok2){ $("r-tel").focus(); return; }
+    var bil = parseInt($("r-bil").value, 10);
+    var kawasan = $("r-kawasan").value.trim() || "-";
+    var level = $("r-level").value;
+    var rows = [["Kursus","Kursus Asas Bekam"],["Tarikh","26 Disember 2026 (Sabtu), 8.00 pagi – 5.00 petang"],["Nama",nama],["Telefon",tel],["Kawasan",kawasan],["Peserta",bil + " orang"],["Pengalaman",level],["Jumlah yuran","RM" + (bil * FEE)]];
+    var dl = $("regSum"); dl.textContent = "";
+    rows.forEach(function(r){
+      var dt = document.createElement("dt"), dd = document.createElement("dd");
+      dt.textContent = r[0]; dd.textContent = r[1]; dl.appendChild(dt); dl.appendChild(dd);
+    });
+    var msg = "Assalamualaikum HCJ, saya ingin mendaftar Kursus Asas Bekam pada 26 Disember 2026.\n\n" +
+      "Nama: " + nama + "\nNo. telefon: " + tel + "\nKawasan: " + kawasan +
+      "\nBilangan peserta: " + bil + "\nPengalaman: " + level +
+      "\nJumlah yuran: RM" + (bil * FEE) + "\n\nMohon sahkan tempat dan cara bayaran. Terima kasih.";
+    $("regWa").href = wa(msg);
+    regForm.hidden = true; regDone.hidden = false;
+    regDone.scrollIntoView({block:"center"});
+  });
+  $("regEdit").addEventListener("click", function(){ regDone.hidden = true; regForm.hidden = false; $("r-nama").focus(); });
+
+  /* Pakej Genqi dan tempahan */
+  var pk = $("pk"), sel = $("b-pk"), bookWa = $("bookWa");
+  function mark(){
+    Array.prototype.forEach.call(pk.querySelectorAll("button"), function(b){
+      var on = b.getAttribute("data-pk") === sel.value;
+      b.setAttribute("aria-pressed", on ? "true" : "false");
+      b.querySelector("u").textContent = on ? "Dipilih" : "Pilih pakej";
+    });
+  }
+  function bookLink(){
+    var nama = $("b-nama").value.trim();
+    var t = $("b-tarikh").value;
+    var tarikh = t ? t.split("-").reverse().join("/") : "Belum pasti";
+    var msg = "Assalamualaikum HCJ, saya ingin menempah sesi Bioelektrik Genqi.\n\n" +
+      "Nama: " + (nama || "-") + "\nPakej: " + (sel.value || "Belum pasti, minta cadangan") +
+      "\nTarikh pilihan: " + tarikh + "\nWaktu pilihan: " + $("b-masa").value +
+      "\n\nMohon maklumkan harga dan slot kosong. Terima kasih.";
+    bookWa.href = wa(msg);
+  }
+  pk.addEventListener("click", function(e){
+    var b = e.target.closest("button"); if (!b) return;
+    sel.value = b.getAttribute("data-pk"); mark(); bookLink();
+    $("tempah").scrollIntoView({block:"center"});
+  });
+  ["b-nama","b-pk","b-tarikh","b-masa"].forEach(function(id){
+    $(id).addEventListener("input", function(){ mark(); bookLink(); });
+    $(id).addEventListener("change", function(){ mark(); bookLink(); });
+  });
+  bookWa.addEventListener("click", function(e){
+    if ($("b-nama").value.trim().length < 2){
+      e.preventDefault();
+      $("b-nama-err").textContent = "Sila isi nama anda dahulu.";
+      $("b-nama").classList.add("invalid"); $("b-nama").focus();
+    } else { $("b-nama-err").textContent = ""; $("b-nama").classList.remove("invalid"); bookLink(); }
+  });
+  try { $("b-tarikh").min = new Date(Date.now() + 8 * 3600000).toISOString().slice(0, 10); } catch (err) {}
+  bookLink();
+})();
+</script>
+</body>
+</html>
